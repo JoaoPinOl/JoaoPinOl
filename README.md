@@ -34,7 +34,7 @@ Estou em transição de carreira para desenvolvimento back-end, com foco em **AP
 
 ## 📬 Contato
 
-📧 seuemail@gmail.com · 💼 [LinkedIn](https://linkedin.com/in/seu-linkedin)
+📧 joaovitorpinheiro902@gmail.com · 💼 [LinkedIn]([https://linkedin.com/in/seu-linkedin](https://www.linkedin.com/in/jo%C3%A3o-vitor-pinheiro-0639b3186/))
 <!--
 **JoaoPinOl/JoaoPinOl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
